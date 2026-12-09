@@ -1,0 +1,11 @@
+[
+    {
+        "username": "yusuf",
+        "surname": "qurbanli",
+        "password": "222",
+        "phone": "333",
+        "age": "14",
+        "disease": "insomnia",
+        "treated": false
+    }
+]
